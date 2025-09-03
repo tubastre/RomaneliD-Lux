@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Romaneli D'Lux - Minha Conta</title>
+    <link rel="stylesheet" href="account.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="index.html" class="logo">
+                Romaneli D'Lux
+            </a>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="produtos.html">Produtos</a></li>
+                    <li><a href="quemsomos.html">Quem Somos</a></li>
+                    <li><a href="contato.html">Contato</a></li>
+                    <li><a href="account.html" class="active">Minha Conta</a></li>
+                </ul>
+            </nav>
+            <div class="header-icons">
+                <a href="search.html"><i class="fas fa-search"></i></a>
+                <a href="cart.html"><i class="fas fa-shopping-bag"></i></a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <section class="account-page">
+            <div class="container">
+                <div class="account-container">
+                    <!-- Sidebar Menu -->
+                    <div class="account-sidebar">
+                        <h3>Minha Conta</h3>
+                        <ul class="sidebar-menu">
+                            <li><a href="#" class="active"><i class="fas fa-user"></i> Informações Pessoais</a></li>
+                            <li><a href="#"><i class="fas fa-shopping-bag"></i> Meus Pedidos</a></li>
+                            <li><a href="#"><i class="fas fa-map-marker-alt"></i> Endereços</a></li>
+                            <li><a href="#"><i class="fas fa-heart"></i> Lista de Desejos</a></li>
+                            <li><a href="#"><i class="fas fa-key"></i> Alterar Senha</a></li>
+                            <li><a href="#"><i class="fas fa-sign-out-alt"></i> Sair</a></li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Account Content -->
+                    <div class="account-content">
+                        <div class="account-header">
+                            <h2>Olá, João Silva</h2>
+                            <a href="#" class="btn btn-outline">Editar Perfil</a>
+                        </div>
+                        
+                        <div class="welcome-message">
+                            <h3>Bem-vindo à sua conta</h3>
+                            <p>Aqui você pode gerenciar suas informações pessoais, visualizar seus pedidos recentes e atualizar suas preferências.</p>
+                        </div>
+                        
+                        <div class="account-info">
+                            <div class="info-card">
+                                <div class="info-card-header">
+                                    <h4>Informações Pessoais</h4>
+                                    <a href="#" class="edit-link">Editar</a>
+                                </div>
+                                <div class="info-grid">
+                                    <div class="info-item">
+                                        <div class="info-label">Nome Completo</div>
+                                        <div class="info-value">João da Silva</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Email</div>
+                                        <div class="info-value">joao.silva@email.com</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">CPF</div>
+                                        <div class="info-value">123.456.789-00</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Telefone</div>
+                                        <div class="info-value">(11) 98765-4321</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Data Nasc.</div>
+                                        <div class="info-value">15/04/1985</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Gênero</div>
+                                        <div class="info-value">Masculino</div>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="info-card">
+                                <div class="info-card-header">
+                                    <h4>Endereço Principal</h4>
+                                    <a href="#" class="edit-link">Editar</a>
+                                </div>
+                                <div class="info-grid">
+                                    <div class="info-item">
+                                        <div class="info-label">CEP</div>
+                                        <div class="info-value">01311-100</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Endereço</div>
+                                        <div class="info-value">Av. Paulista, 1000</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Complemento</div>
+                                        <div class="info-value">Apto 123</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Bairro</div>
+                                        <div class="info-value">Bela Vista</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Cidade</div>
+                                        <div class="info-value">São Paulo</div>
+                                    </div>
+                                    <div class="info-item">
+                                        <div class="info-label">Estado</div>
+                                        <div class="info-value">SP</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="order-history">
+                            <h3>Últimos Pedidos</h3>
+                            <div class="order-list">
+                                <div class="order-item">
+                                    <div class="order-number">#RD34567</div>
+                                    <div class="order-date">15/08/2023</div>
+                                    <div class="order-total">R$ 1.299,90</div>
+                                    <div class="order-status status-delivered">Entregue</div>
+                                    <a href="#" class="btn btn-outline">Detalhes</a>
+                                </div>
+                                <div class="order-item">
+                                    <div class="order-number">#RD34218</div>
+                                    <div class="order-date">02/08/2023</div>
+                                    <div class="order-total">R$ 849,90</div>
+                                    <div class="order-status status-delivered">Entregue</div>
+                                    <a href="#" class="btn btn-outline">Detalhes</a>
+                                </div>
+                                <div class="order-item">
+                                    <div class="order-number">#RD33945</div>
+                                    <div class="order-date">22/07/2023</div>
+                                    <div class="order-total">R$ 1.799,90</div>
+                                    <div class="order-status status-pending">Em Transporte</div>
+                                    <a href="#" class="btn btn-outline">Detalhes</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <h3>Sobre Nós</h3>
+                    <p>A Romaneli D'Lux traz as melhores marcas de moda masculina em um só lugar, com atendimento exclusivo e produtos de qualidade superior.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Links Úteis</h3>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="produtos.html">Produtos</a></li>
+                        <li><a href="quemsomos.html">Quem Somos</a></li>
+                        <li><a href="contato.html">Contato</a></li>
+                        <li><a href="account.html">Minha Conta</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Categorias</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Camisas</a></li>
+                        <li><a href="#">Calças</a></li>
+                        <li><a href="#">Tênis</a></li>
+                        <li><a href="#">Acessórios</a></li>
+                        <li><a href="#">Coleções</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Atendimento</h3>
+                    <ul class="footer-links">
+                        <li><a href="#">Central de Ajuda</a></li>
+                        <li><a href="#">Trocas e Devoluções</a></li>
+                        <li><a href="#">Política de Privacidade</a></li>
+                        <li><a href="#">Termos de Serviço</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2023 Romaneli D'Lux. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+</body>
+</html>
